@@ -1,0 +1,57 @@
+/* Sections enter gently as they come into view. */
+/* 스크롤 등장 효과 */
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition:
+    opacity 0.7s ease var(--reveal-delay, 0ms),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms);
+}
+.scroll-reveal.is-visible,
+.scroll-reveal:focus-within {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* Give the closing message priority over contact details. */
+.contact-grid p {
+  color: var(--text-primary);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.75;
+  letter-spacing: -0.025em;
+}
+.contact-grid a {
+  color: var(--text-muted);
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 28px;
+}
+.contact-grid a:hover {
+  color: var(--accent-blue);
+}
+.contact-grid small {
+  color: var(--text-muted);
+  font-size: 16px;
+}
+/* Keep the navigation and footer comfortable on narrow screens. */
+/* The header, hero and experience summary form the first viewport. */
+.hero-viewport {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+.hero-viewport .header,
+.hero-viewport .stats {
+  flex-shrink: 0;
+}
+.hero-viewport .hero {
+  flex: 1 0 auto;
+  min-height: 0;
+}
+footer .shell small {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--text-muted);
+}

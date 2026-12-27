@@ -1,0 +1,446 @@
+@font-face {
+  font-family: "Pretendard History";
+  src: url("../assets/fonts/pretendard/PretendardVariable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+.projects-more {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 24px;
+  padding: 14px 18px;
+  border: 1px solid var(--accent-blue);
+  border-radius: 4px;
+  background: var(--accent-blue);
+  color: var(--surface);
+  font:
+    700 16px Arial,
+    sans-serif;
+  transition:
+    background-color 0.2s,
+    color 0.2s,
+    border-color 0.2s;
+}
+
+.projects-more > span {
+  display: inline-block;
+  transition: transform 0.25s ease;
+}
+
+.projects-more:hover,
+.projects-more:focus-visible {
+  border-color: var(--nav-bg);
+  background: var(--nav-bg);
+  color: var(--surface);
+}
+
+.projects-more:hover > span,
+.projects-more:focus-visible > span {
+  transform: translate(4px, -4px);
+}
+
+.history-page {
+  padding: 0 0 110px;
+  background: var(--surface);
+  font-family: "Pretendard History", "Malgun Gothic", sans-serif;
+}
+
+.history-intro h1,
+.history-company-heading h2,
+.history-content h3,
+.history-subproject h4 {
+  font-family: Paperlogy, sans-serif;
+}
+
+.history-back,
+.history-bottom-back {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.history-back:hover,
+.history-bottom-back:hover,
+.history-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.history-intro {
+  position: relative;
+  overflow: hidden;
+  padding: 100px 0 94px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.history-eyebrow,
+.history-company-heading > p,
+.history-company-heading > span,
+.history-date {
+  font:
+    700 16px Arial,
+    sans-serif;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.history-intro h1 {
+  position: relative;
+  z-index: 1;
+  margin: 24px 0;
+  font-size: clamp(38px, 5vw, 64px);
+  line-height: 1.25;
+  letter-spacing: -0.06em;
+}
+
+.history-intro h1 span {
+  color: var(--accent-blue);
+  font-style: normal;
+}
+
+.history-intro > p:last-of-type {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: var(--history-body);
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.history-intro-mark {
+  position: absolute;
+  right: 6%;
+  bottom: -0.25em;
+  color: var(--border-default);
+  font:
+    900 clamp(180px, 29vw, 340px) / 1 Arial,
+    sans-serif;
+  letter-spacing: -0.1em;
+  pointer-events: none;
+}
+
+.history-intro-mark span {
+  color: var(--value-border);
+}
+
+.history-company {
+  display: grid;
+  grid-template-columns: minmax(200px, 250px) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 70px);
+  padding: 100px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.history-company-heading {
+  position: sticky;
+  top: 40px;
+  align-self: start;
+}
+
+.history-current {
+  display: grid;
+  gap: 10px;
+  margin-top: 38px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.history-current > span {
+  color: var(--text-muted);
+  font:
+    700 16px Arial,
+    sans-serif;
+  letter-spacing: 0.06em;
+}
+
+.history-current strong {
+  color: var(--accent-blue);
+  font:
+    700 clamp(19px, 2vw, 25px) / 1.4 Arial,
+    sans-serif;
+  animation: history-date-in 0.4s ease both;
+}
+
+@keyframes history-date-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.history-company-heading > p {
+  margin: 0 0 18px;
+}
+.history-company-heading h2 {
+  margin: 0 0 14px;
+  font-size: 30px;
+  letter-spacing: -0.05em;
+}
+.history-company-heading > span {
+  font-weight: 400;
+}
+.history-timeline {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  min-width: 0;
+}
+
+.history-content {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.history-entry {
+  position: relative;
+  padding: 0 0 92px 30px;
+  border-left: 1px solid var(--value-border);
+}
+
+.history-entry:last-child {
+  padding-bottom: 0;
+}
+.history-entry::before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: -5px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent-blue);
+}
+
+.history-date {
+  margin: 0 0 16px;
+  line-height: 1.5;
+  letter-spacing: 0;
+  color: var(--accent-blue);
+}
+.history-content h3 {
+  margin: 0 0 26px;
+  font-size: 24px;
+  line-height: 1.4;
+  letter-spacing: -0.04em;
+}
+.history-screenshots {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  margin: 28px 0 32px;
+}
+.history-screenshots.has-multiple {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.history-screenshot {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface);
+}
+.history-screenshot img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.35s ease;
+}
+.history-screenshot:hover img {
+  transform: scale(1.025);
+}
+.history-screenshot > span {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px;
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 700;
+}
+.history-screenshot > span span {
+  color: var(--accent-blue);
+}
+.history-work {
+  margin: 0;
+  padding-left: 24px;
+  max-width: 56ch;
+  color: var(--history-body);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.7;
+  letter-spacing: 0;
+}
+.history-work li + li {
+  margin-top: 14px;
+}
+.history-work li::marker {
+  color: var(--accent-blue);
+}
+.history-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-top: 24px;
+}
+.history-links a {
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 700;
+}
+.history-links a span {
+  color: var(--accent-blue);
+}
+.history-subprojects {
+  display: grid;
+  gap: 0;
+  margin-top: 36px;
+  border-top: 1px solid var(--border-subtle);
+}
+.history-subproject {
+  padding: 36px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.history-subproject h4 {
+  margin: 0 0 16px;
+  font-size: 21px;
+  line-height: 1.5;
+}
+.history-subproject .history-links {
+  margin-top: 12px;
+}
+.history-bottom-back {
+  display: inline-block;
+  margin-top: 50px;
+}
+
+@media (max-width: 900px) {
+  .history-company {
+    display: block;
+    padding: 65px 0;
+  }
+  .history-company-heading {
+    z-index: 2;
+    top: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px 18px;
+    margin-bottom: 35px;
+    padding: 16px 0;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .history-company-heading > p {
+    width: 100%;
+    margin: 0;
+  }
+  .history-company-heading h2 {
+    margin: 0;
+    font-size: 27px;
+  }
+  .history-current {
+    display: block;
+    margin: 0 0 0 auto;
+    padding: 0;
+    border: 0;
+  }
+  .history-current > span {
+    display: none;
+  }
+  .history-current strong {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 767px) {
+  .work-section .section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .projects-more {
+    gap: 15px;
+    padding: 12px 14px;
+    font-size: 15px;
+  }
+  .history-back,
+  .history-bottom-back {
+    font-size: 15px;
+  }
+  .history-intro {
+    padding: 70px 0;
+  }
+  .history-intro > p:last-of-type {
+    font-size: 16px;
+  }
+  .history-intro-mark {
+    right: 0;
+    opacity: 0.6;
+  }
+  .history-company {
+    padding: 55px 0;
+  }
+  .history-entry {
+    padding: 0 0 56px 22px;
+  }
+  .history-entry:last-child {
+    padding-bottom: 0;
+  }
+  .history-content h3 {
+    font-size: 20px;
+  }
+  .history-screenshots.has-multiple {
+    grid-template-columns: 1fr;
+  }
+  .history-screenshot > span {
+    font-size: 15px;
+  }
+  .history-subproject h4 {
+    font-size: 18px;
+  }
+  .history-work {
+    padding-left: 20px;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+  .history-work li + li {
+    margin-top: 10px;
+  }
+  .history-links a,
+  .history-date,
+  .history-eyebrow,
+  .history-company-heading > p,
+  .history-company-heading > span {
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .projects-more,
+  .projects-more > span {
+    transition: none;
+  }
+  .projects-more:hover > span,
+  .projects-more:focus-visible > span {
+    transform: none;
+  }
+  .history-current strong {
+    animation: none;
+  }
+  .history-screenshot img {
+    transition: none;
+  }
+  .history-screenshot:hover img {
+    transform: none;
+  }
+}

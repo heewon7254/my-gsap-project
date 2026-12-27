@@ -1,0 +1,163 @@
+.detail-page {
+  padding: 60px 0 100px;
+}
+.detail-heading {
+  padding: 50px 0 35px;
+  border-bottom: 1px solid var(--border-default);
+}
+.detail-heading h1 {
+  font-size: clamp(36px, 4vw, 52px);
+  letter-spacing: -0.05em;
+  margin: 18px 0 12px;
+}
+.detail-heading p {
+  font-size: 18px;
+  color: var(--text-muted);
+  margin: 0;
+}
+.detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr);
+  gap: 70px;
+  padding-top: 45px;
+}
+.detail-section {
+  padding-top: 50px;
+}
+.detail-section h2 {
+  font-size: 24px;
+  margin: 0 0 18px;
+}
+.detail-section p,
+.detail-section li {
+  font-size: 16px;
+  line-height: 1.9;
+  color: var(--text-muted);
+}
+.detail-section ul {
+  padding-left: 22px;
+}
+.detail-section li + li {
+  margin-top: 12px;
+}
+.detail-aside {
+  border-top: 2px solid var(--text-primary);
+  height: max-content;
+}
+.detail-aside > div {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--border-default);
+}
+.detail-aside > div span {
+  display: block;
+  color: var(--text-muted);
+  font-size: 16px;
+  margin-bottom: 9px;
+}
+.detail-aside strong {
+  font-size: 16px;
+  line-height: 1.7;
+}
+.detail-aside .button {
+  margin-top: 25px;
+}
+.detail-extra-link {
+  display: block;
+  margin-top: 20px;
+  font-weight: 700;
+}
+.detail-bottom-link {
+  display: inline-block;
+  margin-top: 70px;
+  font-weight: 700;
+}
+.detail-extra-link:hover {
+  text-decoration: underline;
+}
+.about-art {
+  padding: 0;
+  overflow: hidden;
+  border-radius: 4px;
+}
+.profile-photo {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+.project-title {
+  margin-top: 16px;
+}
+.about-art {
+  height: auto;
+}
+.profile-photo {
+  height: 100%;
+  object-position: center top;
+}
+.about-art {
+  aspect-ratio: 1086/1448;
+}
+.project-screenshot {
+  height: 300px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--placeholder-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.project-screenshot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.screenshot-cms {
+  background: var(--surface);
+}
+.screenshot-cms img {
+  object-fit: contain;
+  object-position: center;
+}
+.screenshot-unavailable {
+  flex-direction: column;
+  color: var(--text-muted);
+  gap: 10px;
+}
+.screenshot-unavailable span {
+  font:
+    700 28px Arial,
+    sans-serif;
+  color: var(--text-primary);
+}
+.screenshot-unavailable p {
+  font-size: 16px;
+  margin: 0;
+}
+.detail-preview .project-screenshot {
+  height: 380px;
+}
+.detail-preview .project-screenshot img {
+  object-fit: contain;
+}
+.detail-full-screenshot {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+.hero h1 {
+  font-size: clamp(30px, 2.7vw, 40px);
+  line-height: 1.35;
+}
+.hero-copy .hero-desc {
+  margin: 0 0 16px;
+}
+.hero-actions {
+  flex-wrap: wrap;
+}
+.contact-grid p {
+  margin: 0 0 20px;
+}
+/* 인트로 */

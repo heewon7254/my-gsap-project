@@ -1,0 +1,53 @@
+.contact {
+  background: var(--page-bg);
+}
+.contact-top {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--contact-border);
+  padding-bottom: 20px;
+  font: 700 16px Arial;
+  color: var(--text-muted);
+}
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  padding-top: 45px;
+}
+.contact-grid h2 {
+  margin: 0;
+}
+.contact-grid h2 span {
+  color: var(--accent-blue);
+}
+.contact-grid a {
+  display: block;
+  border-bottom: 1px solid var(--contact-link-border);
+  padding: 17px 0;
+}
+.contact-grid a span {
+  float: right;
+}
+.contact-grid small {
+  display: block;
+  font: 700 16px Arial;
+  margin-top: 15px;
+}
+footer {
+  background: var(--surface);
+}
+footer .shell {
+  height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+footer small,
+footer .shell > a:last-child {
+  font: 700 16px Arial;
+  color: var(--text-muted);
+}
+footer .shell > a:last-child {
+  font-family: Paperlogy;
+}

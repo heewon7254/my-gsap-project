@@ -1,0 +1,49 @@
+.about-section {
+  background: var(--surface);
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 90px;
+  align-items: center;
+}
+.about-art {
+  background: var(--about-image-bg);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.about-copy {
+  max-width: 510px;
+}
+.about-copy p {
+  margin: 20px 0;
+}
+.about-copy .text-link {
+  display: inline-block;
+  margin-top: 12px;
+}
+.values {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  margin-top: 70px;
+}
+.values > div {
+  border-top: 1px solid var(--value-border);
+  padding-top: 18px;
+}
+.values span {
+  font: 700 16px Arial;
+  color: var(--accent-blue-bright);
+}
+.values h3 {
+  font-size: 16px;
+  margin: 17px 0 8px;
+}
+.values p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--text-muted);
+}
+/* 업무 영역 */

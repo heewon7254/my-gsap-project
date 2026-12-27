@@ -1,0 +1,583 @@
+/* Responsive layouts and motion preferences */
+@media (min-width: 901px) {
+  .project-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+  }
+  .project-title h3 {
+    overflow-wrap: anywhere;
+  }
+  .tags {
+    gap: 6px;
+  }
+}
+@media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: 300px 1fr;
+    gap: 45px;
+  }
+  .approach-grid {
+    gap: 50px;
+  }
+  .hero {
+    gap: 24px;
+  }
+  .hero-orb-visual {
+    height: 180px;
+  }
+  .hero-shared-orb {
+    width: 100px;
+  }
+  .hero-orbit {
+    width: 125px;
+  }
+  .hero-orbit-two {
+    width: 170px;
+  }
+  .hero {
+    grid-template-columns: minmax(0, 1fr) 270px;
+  }
+  .hero-orb-visual {
+    width: 270px;
+  }
+  .hero-identity {
+    font-size: 40px;
+  }
+  .hero-droplets { display: none; }
+}
+@media (max-width: 767px) {
+  .shell {
+    width: calc(100% - 40px);
+  }
+  .header {
+    height: 64px;
+  }
+  .header nav {
+    font-size: 16px;
+  }
+  .header nav a:nth-child(3) {
+    display: none;
+  }
+  .nav-contact span {
+    margin-left: 5px;
+  }
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+    padding-top: 60px;
+    padding-bottom: 45px;
+  }
+  .hero-orb-visual {
+    display: none;
+  }
+  .hero h1 {
+    margin: 22px 0;
+  }
+  .hero-sign {
+    margin-top: 30px;
+  }
+  .stats {
+    padding: 22px 0;
+    gap: 15px;
+  }
+  .stats > div:nth-child(2) {
+    display: none;
+  }
+  .strip-inner b {
+    font-size: 16px;
+  }
+  .section {
+    padding: 75px 0;
+  }
+  .section h2 {
+    font-size: 29px;
+  }
+  .section-heading {
+    align-items: start;
+  }
+  .heading-note {
+    display: none;
+  }
+  .project-title h3 {
+    font-size: 16px;
+  }
+  .project-title b {
+    font-size: 16px;
+  }
+  .project > p {
+    font-size: 16px;
+  }
+  .chart {
+    height: 90px;
+  }
+  .about-grid,
+  .approach-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .values {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-top: 45px;
+  }
+  .values h3 {
+    margin: 10px 0;
+  }
+  .services {
+    margin-top: 15px;
+  }
+  .contact-grid {
+    padding-top: 35px;
+  }
+  footer .shell {
+    height: 75px;
+  }
+  footer small {
+    font-size: 16px;
+  }
+  body {
+    font-size: 15px;
+  }
+  .eyebrow,
+  .header nav,
+  .button,
+  .text-link,
+  .hero-desc,
+  .hero-sign b,
+  .hero-sign small,
+  .stats p,
+  .stats small,
+  .stats > a,
+  .skill-heading small,
+  .strip-inner b,
+  .section-heading p,
+  .heading-note,
+  .project-title h3,
+  .project-title b,
+  .project > p,
+  .tags span,
+  .extra-links,
+  .about-copy p,
+  .values span,
+  .values h3,
+  .values p,
+  .services small,
+  .contact-top,
+  .contact-grid p,
+  .contact-grid a,
+  .contact-grid small,
+  footer small,
+  footer .shell > a:last-child {
+    font-size: 15px;
+  }
+  .project-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .header nav {
+    gap: 10px;
+  }
+  .header nav a {
+    font-size: 15px;
+  }
+  .nav-contact {
+    padding: 10px;
+  }
+  .stats {
+    grid-template-columns: 1fr;
+  }
+  .stats > a {
+    justify-self: start;
+  }
+  .contact-top {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .skill-list {
+    gap: 24px;
+    padding-right: 24px;
+  }
+  .skill-icons img {
+    width: 24px;
+    height: 24px;
+  }
+  .stats .experience-stat {
+    gap: 16px;
+  }
+  .experience-value {
+    font-size: 36px;
+  }
+  .experience-stat p {
+    padding-left: 16px;
+  }
+  .experience-value span {
+    font-size: 15px;
+  }
+  .project-detail-link,
+  .detail-back,
+  .detail-section p,
+  .detail-section li,
+  .detail-aside > div span,
+  .detail-aside strong {
+    font-size: 15px;
+  }
+  .detail-page {
+    padding: 40px 0 70px;
+  }
+  .detail-heading {
+    padding: 40px 0 25px;
+  }
+  .detail-heading p {
+    font-size: 16px;
+  }
+  .detail-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding-top: 30px;
+  }
+  .detail-section {
+    padding-top: 35px;
+  }
+  .detail-section h2 {
+    font-size: 21px;
+  }
+  .detail-bottom-link {
+    margin-top: 45px;
+  }
+  .about-art {
+    height: auto;
+    max-width: 340px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  .project-screenshot {
+    height: 300px;
+  }
+  .screenshot-unavailable p {
+    font-size: 15px;
+  }
+  .detail-preview .project-screenshot {
+    height: 300px;
+  }
+  .hero h1 {
+    font-size: clamp(26px, 7vw, 36px);
+  }
+  .intro-header,
+  .intro-bottom {
+    width: calc(100% - 40px);
+  }
+  .intro-header {
+    padding-top: 22px;
+  }
+  .intro-bottom,
+  .intro-eyebrow {
+    font-size: 15px;
+  }
+  .intro-caption {
+    line-height: 1.7;
+  }
+  .intro-bottom {
+    padding-bottom: 24px;
+    flex-wrap: wrap;
+  }
+  .intro-bottom > span:first-child {
+    width: 100%;
+  }
+  .intro-sticky::before {
+    width: 85vw;
+  }
+  .intro-sticky::after {
+    width: 65vw;
+  }
+  .intro-header button {
+    font-size: 15px;
+  }
+  .intro-ring {
+    width: 85vw;
+  }
+  .intro-center h1 {
+    font-size: clamp(26px, 7vw, 42px);
+  }
+  .intro-caption {
+    font-size: 16px;
+  }
+  .intro-center h1.intro-title-long {
+    font-size: clamp(22px, 6vw, 34px);
+  }
+  .intro-shared-orb {
+    width: min(52vw, 230px);
+  }
+  .hero {
+    min-height: 0;
+  }
+  .hero-orb-visual {
+    align-self: flex-end;
+    height: 120px;
+    margin-top: -20px;
+  }
+  .hero-shared-orb {
+    width: 58px;
+  }
+  .hero-orbit {
+    width: 94px;
+  }
+  .hero-orbit-two {
+    width: 118px;
+  }
+  .hero-orb-visual {
+    width: 230px;
+  }
+  .hero-identity {
+    font-size: 34px;
+  }
+  .contact-grid p {
+    font-size: 17px;
+    line-height: 1.8;
+  }
+  .contact-grid a,
+  .contact-grid small {
+    font-size: 15px;
+  }
+  .hero-viewport .hero {
+    gap: 12px;
+    padding-top: clamp(24px, 4vh, 40px);
+    padding-bottom: 24px;
+  }
+  .hero-viewport .hero h1 {
+    margin: 18px 0;
+  }
+  .hero-viewport .hero-actions {
+    margin-top: 16px;
+    gap: 14px;
+  }
+  .hero-viewport .hero-sign {
+    margin-top: 18px;
+  }
+  .hero-viewport .hero-orb-visual {
+    height: 80px;
+    margin-top: 0;
+  }
+  .hero-viewport .stats {
+    padding-top: 16px;
+    padding-bottom: 16px;
+    gap: 8px;
+  }
+  .hero-sign .hero-values {
+    letter-spacing: -0.03em;
+  }
+  .hero-sign-main b,
+  .hero-sign-role,
+  .hero-sign .hero-values {
+    font-size: 15px;
+  }
+}
+@media (min-width: 601px) and (max-width: 767px) {
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 20px;
+  }
+}
+@media (max-width: 400px) {
+  .header {
+    height: auto;
+  }
+  .header-inner {
+    height: auto;
+    min-height: 0;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 14px 0;
+  }
+  .header nav {
+    flex: 0 0 100%;
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .header nav a {
+    white-space: nowrap;
+  }
+  .nav-contact {
+    padding: 9px 10px;
+  }
+  footer .shell {
+    height: auto;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px 16px;
+    padding: 20px 0;
+  }
+  footer .shell .brand {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  footer .shell > a:last-child {
+    grid-column: 2;
+    grid-row: 1;
+    white-space: nowrap;
+  }
+  footer .shell small {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    overflow-wrap: anywhere;
+  }
+  .hero {
+    padding-top: 48px;
+    padding-bottom: 34px;
+    gap: 24px;
+  }
+  .hero-orb-visual {
+    height: 100px;
+    margin-top: 0;
+  }
+  .hero-orbit {
+    width: 85px;
+  }
+  .hero-orbit-two {
+    width: 110px;
+  }
+}
+@media (max-width: 360px) {
+  .hero h1 {
+    font-size: 24px;
+    line-height: 1.35;
+  }
+  .hero-identity {
+    font-size: 30px;
+  }
+  .hero-sign .hero-values {
+    letter-spacing: -0.065em;
+    gap: 2px 4px;
+  }
+  .hero-values > span + span::before {
+    margin-right: 4px;
+    content: none;
+  }
+}
+@media (min-width: 768px) and (max-height: 800px) {
+  .hero-viewport .hero {
+    padding-top: 50px;
+    padding-bottom: 45px;
+  }
+}
+@media (max-width: 400px) and (max-height: 800px) {
+  .header-inner {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+  .hero-viewport .hero {
+    padding-top: 16px;
+    padding-bottom: 12px;
+    gap: 6px;
+  }
+  .hero-viewport .hero h1 {
+    margin: 12px 0;
+  }
+  .hero-viewport .hero-actions {
+    margin-top: 10px;
+    gap: 8px 14px;
+  }
+  .hero-viewport .hero-sign {
+    margin-top: 10px;
+  }
+  .hero-viewport .hero-orb-visual {
+    height: 50px;
+  }
+  .hero-viewport .hero-orbit {
+    width: 65px;
+  }
+  .hero-viewport .hero-orbit-two {
+    width: 88px;
+  }
+  .hero-viewport .hero-identity {
+    font-size: 25px;
+  }
+  .hero-viewport .stats {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+}
+@media (max-width: 360px) and (max-height: 800px) {
+  .hero-viewport .hero-sign {
+    margin-top: 4px;
+  }
+  .hero-viewport .hero-orb-visual {
+    height: 40px;
+  }
+}
+@media (max-width: 400px) and (max-height: 700px) {
+  .hero-viewport .hero-sign {
+    display: none;
+  }
+}
+@media (pointer: fine) {
+  body {
+    cursor:
+      url("../assets/img/skincare-cursor.svg") 4 2,
+      auto;
+  }
+  a,
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skill-copy {
+    display: none;
+  }
+  .skill-marquee {
+    overflow-x: auto;
+  }
+  .skill-track {
+    min-width: 0;
+    animation: none;
+  }
+  .skill-list {
+    padding-right: 0;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  .intro-center h1,
+  .intro-caption {
+    animation: none;
+  }
+  .intro {
+    transition: none;
+  }
+  .intro-ring-progress {
+    transition: none;
+  }
+  .intro-scene,
+  .intro-scene.is-active {
+    transition: none;
+  }
+  .intro-ring-progress {
+    stroke-dashoffset: 0;
+  }
+  .hero-shared-orb,
+  .hero-identity,
+  .hero-droplets span {
+    transition: none !important;
+  }
+  .hero-orb-visual.is-revealed .hero-identity {
+    filter: none;
+  }
+  .hero-orb-visual.is-revealed .hero-identity:hover > span {
+    animation: none;
+  }
+  .scroll-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

@@ -1,0 +1,61 @@
+.approach {
+  background: var(--approach-bg);
+  color: var(--section-heading);
+}
+.approach-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+}
+.eyebrow.light {
+  color: var(--section-label);
+}
+.approach h2 {
+  font-size: 38px;
+}
+.approach h2 span {
+  color: var(--section-accent);
+}
+.approach p {
+  font-family: "Pretendard History", "Malgun Gothic", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.75;
+  color: var(--section-text);
+}
+.services > div {
+  display: flex;
+  gap: 30px;
+  padding: 0 0 27px;
+  margin-bottom: 27px;
+  border-bottom: 1px solid var(--section-divider);
+}
+.services > div:last-child {
+  border: 0;
+  margin-bottom: 0;
+}
+.services > div > span {
+  font: 700 16px Arial;
+  color: var(--section-number);
+}
+.services h3 {
+  font-size: 18px;
+  margin: 0;
+}
+.services p {
+  margin: 10px 0;
+}
+.services small {
+  font: 700 16px Arial;
+  color: var(--section-caption);
+}
+
+@media (max-width: 600px) {
+  .approach p {
+    font-size: 16px;
+  }
+  .services h3 {
+    font-size: 17px;
+  }
+}
+/* 연락처와 푸터 */

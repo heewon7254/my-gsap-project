@@ -1,0 +1,80 @@
+.stats {
+  border-top: 1px solid var(--border-default);
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  align-items: center;
+  min-height: 115px;
+}
+.stats > div {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+.stats p {
+  font-size: 16px;
+  line-height: 1.7;
+  font-weight: 700;
+}
+.stats small {
+  font: 700 16px Arial;
+  color: var(--text-muted);
+}
+.stats > a {
+  font-size: 16px;
+  color: var(--text-muted);
+}
+.stats > a span {
+  margin-left: 25px;
+}
+.skill-strip {
+  background: var(--surface);
+}
+.strip-inner {
+  padding: 27px 0;
+}
+.skill-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.skill-heading small {
+  font: 700 16px Arial;
+  color: var(--text-muted);
+}
+.skill-marquee:focus-visible {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 4px;
+}
+.skill-marquee {
+  overflow: hidden;
+  margin-top: 20px;
+}
+.skill-track {
+  display: flex;
+  width: max-content;
+  min-width: 200%;
+  animation: skills-scroll 45s linear infinite;
+}
+.skill-marquee:hover .skill-track,
+.skill-marquee:focus-within .skill-track {
+  animation-play-state: paused;
+}
+.skill-list {
+  display: flex;
+  flex: 1 0 50%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding-right: 32px;
+}
+@keyframes skills-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+.strip-inner b {
+  font: 700 16px Arial;
+  color: var(--skill-ink);
+}
+/* 프로젝트 */

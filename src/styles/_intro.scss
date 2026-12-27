@@ -1,0 +1,229 @@
+.intro {
+  position: relative;
+  isolation: isolate;
+  background: var(--intro-bg);
+  color: var(--intro-ink);
+}
+.intro-sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+.intro-sticky::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  width: min(65vw, 680px);
+  aspect-ratio: 1;
+  border: 1px solid var(--intro-rule);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0.55;
+  pointer-events: none;
+}
+.intro-sticky::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  width: min(45vw, 470px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle, var(--intro-glow), transparent 70%);
+  opacity: 0.45;
+  pointer-events: none;
+}
+.intro-header,
+.intro-bottom {
+  position: relative;
+  z-index: 2;
+  width: min(1180px, calc(100% - 64px));
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.intro-header {
+  padding-top: 32px;
+  font:
+    900 20px Arial,
+    sans-serif;
+  letter-spacing: -0.06em;
+}
+.intro-dot {
+  color: var(--intro-blue);
+}
+.intro-bottom {
+  font:
+    700 16px Paperlogy,
+    Arial,
+    sans-serif;
+  letter-spacing: 0;
+}
+.intro-center {
+  position: relative;
+  text-align: center;
+  padding: 20px;
+}
+.intro-eyebrow {
+  font:
+    700 16px Arial,
+    sans-serif;
+  letter-spacing: 0.12em;
+  color: var(--intro-muted);
+  margin: 0 0 25px;
+}
+.intro-center h1 {
+  font:
+    700 clamp(44px, 7vw, 96px) / 1.05 Arial,
+    sans-serif;
+  color: var(--intro-blue);
+  margin: 0;
+}
+.intro-caption {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 25px 0 0;
+}
+.intro-bottom {
+  padding-bottom: 32px;
+  color: var(--intro-muted);
+}
+.intro-progress {
+  font-family: Arial, sans-serif;
+}
+.intro-step {
+  height: 100svh;
+  min-height: 480px;
+  pointer-events: none;
+}
+.intro-step:first-of-type {
+  margin-top: -100svh;
+}
+.intro-reduced .intro-sticky {
+  position: relative;
+}
+#top:focus {
+  outline: none;
+}
+.intro-sticky + .intro-step {
+  margin-top: -100svh;
+}
+.intro button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.intro-header button {
+  font:
+    700 16px Paperlogy,
+    Arial,
+    sans-serif;
+  letter-spacing: 0;
+  border-bottom: 1px solid var(--intro-ink);
+  padding-bottom: 5px;
+}
+.intro-bottom button {
+  color: var(--intro-ink);
+}
+.intro button:focus-visible {
+  outline: 3px solid var(--intro-blue);
+  outline-offset: 5px;
+}
+.intro {
+  transition: opacity 0.7s ease;
+}
+.intro.is-leaving {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  opacity: 0;
+  pointer-events: none;
+}
+.intro.is-leaving .intro-sticky {
+  position: relative;
+}
+.intro {
+  --intro-progress-value: 0;
+}
+.intro-sticky::before {
+  display: none;
+}
+.intro-ring {
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  width: min(65vw, 680px);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  overflow: visible;
+  pointer-events: none;
+}
+.intro-ring circle {
+  fill: none;
+}
+.intro-ring-track {
+  stroke: var(--intro-rule);
+}
+.intro-ring-progress {
+  stroke: var(--intro-blue);
+  stroke-linecap: round;
+  transform: rotate(-90deg);
+  transform-origin: center;
+  transition: stroke-dashoffset 0.3s ease;
+}
+.intro-caption {
+  word-break: keep-all;
+}
+.intro-center h1 {
+  font-family: Arial, sans-serif;
+  font-size: clamp(32px, 5.1vw, 72px);
+  letter-spacing: -0.045em;
+  overflow-wrap: anywhere;
+}
+.intro-caption strong {
+  color: var(--intro-blue);
+  font-weight: 700;
+  font-size: 1.2em;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.intro-acrostic {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 24px;
+}
+.intro-acrostic span {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--intro-rule);
+  border-radius: 50%;
+  color: var(--intro-ink);
+  font-size: 16px;
+  font-weight: 700;
+  transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+}
+.intro-acrostic .is-active {
+  border-color: var(--intro-blue);
+  background: var(--intro-blue);
+  color: var(--surface);
+}
+.intro-center h1.intro-title-long {
+  font-size: clamp(28px, 3.7vw, 52px);
+  letter-spacing: -0.04em;
+}
+/* 인트로와 메인을 연결하는 물방울 */
